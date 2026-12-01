@@ -1,1 +1,155 @@
-<!doctype html><meta charset="utf-8"><title>pjb-tech</title><p><a href="foxhole-site/">Foxhole</a></p>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foxhole - backup and setup for Windows and Linux</title>
+<meta name="description" content="Foxhole is a personal desktop app that backs up and restores settings and files, reinstalls apps and applies tweaks on a PC that runs Windows and Linux.">
+<meta name="theme-color" content="#0d111a">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="favicon.png" alt="">Foxhole</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#drive">How it works</a>
+      <a href="#google-drive">Google Drive</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Personal project &middot; Rust + Tauri</span>
+        <h1>Your PC, set up and backed up. <span>On both OSes.</span></h1>
+        <p class="lede">Foxhole backs up app settings, personal files and system tweaks to your own drive, puts them
+          back on a fresh install, and keeps Windows and Linux in step on a dual-boot PC.</p>
+        <div class="os-row">
+          <span class="chip"><b>Windows</b> 10 / 11</span>
+          <span class="chip"><b>Linux</b> Arch &middot; CachyOS &middot; KDE Plasma</span>
+        </div>
+        <div class="cta">
+          <a class="btn btn-primary" href="#features">See what it does</a>
+          <a class="btn btn-ghost" href="privacy.html">Privacy policy</a>
+        </div>
+      </div>
+      <div class="hero-art"><img src="logo.png" alt="Foxhole logo: a pink fox under a crescent moon" width="340" height="340"></div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="kicker">Features</div>
+      <h2>Everything a reinstall wipes out, kept safe.</h2>
+      <p class="section-lede">Each OS gets its own Home, Backups, Apps, Quick tweaks and Setup. The OS you're not on is
+        view-only, so you can see what's backed up for it without touching it from the wrong side.</p>
+
+      <div class="grid">
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/><circle cx="7" cy="7" r=".6"/><circle cx="7" cy="12" r=".6"/><circle cx="7" cy="17" r=".6"/></svg></div>
+          <h3>Backups</h3>
+          <p>Game, app and system settings, each showing its date on this PC, your Foxhole drive, Proton Drive and Google Drive.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h6l2 2h8v12H4z"/></svg></div>
+          <h3>My files <span class="tag">Both OSes</span></h3>
+          <p>Documents, Pictures, Videos and Music, sorted by type. Projects keep related files together. Restore puts every file back where it was.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M7 18a5 5 0 0 1-.6-9.96A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/><path d="M12 11v6M9.5 13.5 12 11l2.5 2.5"/></svg></div>
+          <h3>Online backups <span class="tag">Both OSes</span></h3>
+          <p>Proton Drive (end-to-end encrypted by Proton) or Google Drive (encrypted by Foxhole with your passphrase).</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><path d="M16.5 13v7M13 16.5h7"/></svg></div>
+          <h3>Apps</h3>
+          <p>Your app list per OS with installed version, from winget, pacman and Flatpak. Install everything that's missing in one go.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></div>
+          <h3>Quick tweaks</h3>
+          <p>One-click changes like no ads or raw mouse input, each with an exact Undo that puts back what was there.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="9" height="7" rx="1"/><rect x="12.5" y="5" width="9" height="7" rx="1"/><path d="M7 15v3M17 15v3M4 19h16"/></svg></div>
+          <h3>Dual-boot <span class="tag">Both OSes</span></h3>
+          <p>One monitor layout and wallpaper for both OSes, matched by monitor name, so ports don't matter.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/></svg></div>
+          <h3>OS images</h3>
+          <p>The newest Fedora, CachyOS, Arch, Bazzite and more, checked against each project's published checksum.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg></div>
+          <h3>Setup</h3>
+          <p>A fresh-PC run: update, install your apps, then apply monitors, wallpaper, power and panel settings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="drive" class="alt">
+    <div class="wrap split">
+      <div>
+        <div class="kicker">How it works</div>
+        <h2>One drive both OSes can read.</h2>
+        <p class="section-lede">Everything lives in one Foxhole folder on a shared drive. Back up on Windows, restore on
+          Linux, or the other way round.</p>
+        <ul class="checks">
+          <li><div><b>Signed backups.</b> <span>A backup changed outside Foxhole is caught before it's restored.</span></div></li>
+          <li><div><b>Preview before restore.</b> <span>You see what will change, and what's on the PC is copied aside first.</span></div></li>
+          <li><div><b>Older versions kept.</b> <span>Unchanged files are hard links, so history takes almost no space.</span></div></li>
+          <li><div><b>Never runs as admin.</b> <span>Steps that need it run as one fixed script behind your OS's own password prompt.</span></div></li>
+        </ul>
+      </div>
+      <div class="window" aria-label="Example Foxhole folder layout">
+        <div class="bar"><i></i><i></i><i></i></div>
+<pre><span class="d">Foxhole\Backups\</span>
+  <span class="d">Windows\</span>  <span class="d">Linux\</span>  <span class="d">Shared\</span>
+    &lt;type&gt;\&lt;item&gt;\          <span class="c"># latest copy, signed</span>
+  <span class="d">My files\</span>
+    Pictures\Downloads\cat.jpg
+  <span class="d">Projects\</span>
+    DnD\Pictures\maps\cave.png
+  <span class="d">Foxhole settings\</span>      <span class="c"># layout, wallpaper</span>
+  <span class="d">Older versions\</span>
+    11-30-2026 03-15-42 PM\</pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="google-drive">
+    <div class="wrap">
+      <div class="privacy-band">
+        <svg class="shield" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+        <div>
+          <h2>Google Drive, limited to its own files</h2>
+          <p>When Google Drive is used, Foxhole signs in with Google's limited <code>drive.file</code> access: it can only
+            see and change the files it created itself, not the rest of your Drive. Backups are encrypted on your
+            computer before upload. Foxhole has no server and collects nothing about you.</p>
+        </div>
+        <a class="btn btn-ghost" href="privacy.html">Read the policy</a>
+      </div>
+      <p class="dim" style="margin-top:28px;font-size:15px">Foxhole is a personal project used by its author. It is not
+        offered as a service.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Foxhole &middot; no analytics, no cookies, no tracking</span>
+    <nav><a href="#features">Features</a><a href="privacy.html">Privacy policy</a></nav>
+  </div>
+</footer>
+
+</body>
+</html>
